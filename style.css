@@ -1,0 +1,52 @@
+/* Custom Styles for Bumia Partners Ltd Light Theme */
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: 'Cinzel', serif;
+}
+
+/* Continuous 4-Second Wave Simmer Animation for Buttons */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -150%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.45) 50%,
+    transparent 70%
+  );
+  transform: rotate(25deg);
+  animation: waveShimmer 4s infinite linear;
+}
+
+@keyframes waveShimmer {
+  0% {
+    left: -150%;
+  }
+  20% {
+    left: 150%;
+  }
+  100% {
+    left: 150%;
+  }
+}
+
+/* Smooth Focus States */
+input:focus, select:focus, textarea:focus {
+  box-shadow: 0 0 0 2px rgba(184, 115, 51, 0.2);
+}
